@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "game": "roommate",
+  "generatedAt": "2026-07-13T06:47:03.053Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/31.data": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 62628608,
+      "sha256": "4c603a5f434459f4e2b10dd5f56006e0b90ac473b6aa63f70a0c6b090d490248",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-4c603a5f434459f4/part-000.bin",
+          "size": 19922944,
+          "sha256": "001d16b58ac1dc37296a76400087f2d3ab92c650fd6a295934128d7d50e05403"
+        },
+        {
+          "path": "_unity_chunks/data-4c603a5f434459f4/part-001.bin",
+          "size": 19922944,
+          "sha256": "519df4ea84a11d9c54f5ea40df5e663aeb187cdc45122ffe5732ce395982e163"
+        },
+        {
+          "path": "_unity_chunks/data-4c603a5f434459f4/part-002.bin",
+          "size": 19922944,
+          "sha256": "288ffffc73f0f0e4dd42fe7b764791b5afa45e6deeb2d1dc5628587d39893404"
+        },
+        {
+          "path": "_unity_chunks/data-4c603a5f434459f4/part-003.bin",
+          "size": 2859776,
+          "sha256": "166e2d1b4e9634314ac62ce1717250824c39b5a929e2a49c6df4ff79b2cdb748"
+        }
+      ]
+    },
+    "Build/31.wasm": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 26769616,
+      "sha256": "3014391ee04b21124d1e96675503f1eef99ca0adf2404b28a14d6030499e89ec",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-3014391ee04b2112/part-000.bin",
+          "size": 19922944,
+          "sha256": "c9bf3560b6010acdb2be134a24daeb2df20884c0350fba795b5b5a2b5c04132b"
+        },
+        {
+          "path": "_unity_chunks/wasm-3014391ee04b2112/part-001.bin",
+          "size": 6846672,
+          "sha256": "3623c23a5bb005a277e9da8d5f9433306f17f47259f7ed90d22b6c5e21bc6f00"
+        }
+      ]
+    }
+  }
+}
